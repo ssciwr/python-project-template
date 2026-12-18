@@ -28,9 +28,6 @@ This is an explanation of the file structure that the cookiecutter generated for
   * `.github/dependabot.yml` configures the DependaBot integration on GitHub that
     allows you to automatically create pull requests for updates of the used actions
     in `.github/workflows/ci.yml`.
-  * `.gitlab-ci.yml` describes the configuration for Gitlab CI. For further
-    reading, we recommend [Gitlabs quick start guide](https://docs.gitlab.com/ee/ci/quick_start/)
-    and the [Gitlab CI configuration reference](https://docs.gitlab.com/ce/ci/yaml/)
   * `.pre-commit-config.yaml` contains a configuration for the [pre-commit](https://pre-commit.com/)
     tool. It was added because the `pre-commit` tool was found in your Python environment.
   * `.readthedocs.yml` configures the documentation build process at [ReadTheDocs](https://readthedocs.org).
