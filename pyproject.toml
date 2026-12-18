@@ -14,16 +14,23 @@ build-backend = "setuptools.build_meta"
 name = "your_project"
 description = "Add short description here"
 readme = "README.md"
-maintainers = [
+authors = [
     { name = "Your Name", email = "your@email.com" },
 ]
 version = "0.0.1"
-requires-python = ">=3.10"
-license-files = ["LICEN[CS]E*"]
+requires-python = ">=3.11"
+license-files = [
+    "LICENSE.md",
+    "COPYING.md",
+]
 license = "MIT"
 classifiers = [
-    "Programming Language :: Python :: 3",
     "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
 ]
 dependencies = [
 ]
